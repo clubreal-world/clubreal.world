@@ -18,6 +18,8 @@ We will be playing The Flaming Lips' 1997 experimental quad-album ZAIREEKA as re
 
 We will also be showcasing an example of Conrad Schnitzler's "Cassette Concerts" - 1989's CON DUO, originally created for Music In The Dark Concert series in NYC, and comprising of performances with parts dubbed to multiple cassettes, which like Zaireeka, are intended to be played simultaneously, providing a unique fusion of performance and playback. 
 
+COME TRIP WITH US ON THIS VERY INTERESTING EVENING.
+
 Saturday, January 23
 
 Lit Coffee
