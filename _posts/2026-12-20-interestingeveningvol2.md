@@ -20,6 +20,8 @@ We will also be showcasing an example of Conrad Schnitzler's "Cassette Concerts"
 
 Saturday, January 23
 
+Lit Coffee
+
 Bethlehem PA
 
 6pm // FREE
