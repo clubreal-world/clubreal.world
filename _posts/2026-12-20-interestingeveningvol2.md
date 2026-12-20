@@ -10,7 +10,9 @@ ClubRealWorld Presents:
 
 <img src="/images/interestingeveningvol2.png">
 
-Interesting Evening Vol 2: A "Concert" for Turntables and Tape Decks featuring The Flaming Lips' Zaireeka and Conrad Schnitzler's CON DUO. 
+Interesting Evening Vol 2: 
+
+A "Concert" for Turntables and Tape Decks featuring The Flaming Lips' Zaireeka and Conrad Schnitzler's CON DUO. 
 
 Join us at Lit Coffee on 1/23 for a spacio-temporal psychedelic feast or the ears in quadraphonic sound. 
 
